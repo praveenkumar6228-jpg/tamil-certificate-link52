@@ -1,0 +1,9 @@
+{
+  "name": "kasc-tamil-e-certificate-portal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tamil Department E-Certificate Portal - Kongunadu Arts & Science College (Autonomous)",
+  "scripts": {
+    "dev": "npx serve ."
+  }
+}

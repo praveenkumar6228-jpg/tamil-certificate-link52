@@ -1,0 +1,10 @@
+{
+  "name": "தமிழ்த்துறை மின்-சான்றிதழ் தளம்",
+  "short_name": "Tamil E-Cert",
+  "description": "Kongunadu Arts & Science College (Autonomous) - Tamil Department E-Certificate Portal",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#060b18",
+  "theme_color": "#060b18",
+  "orientation": "any"
+}
